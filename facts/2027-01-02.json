@@ -1,0 +1,104 @@
+{
+  "animals": {
+    "check": [
+      "viscera are visible",
+      "heart pumping blood",
+      "translucent"
+    ],
+    "fact": "You can see a glass frog's heart beating through the skin of its belly.",
+    "more": "Some glass frogs in the forests of Central and South America have clear skin underneath. You can also see food moving through the gut. The clear skin helps the frog blend in on a leaf, so hungry animals have a harder time spotting it.",
+    "photo": {
+      "file": "File:Glass frogs.jpg",
+      "alt": "5 pale green glass frogs sitting in a row on a big green leaf",
+      "saved": "2027-01-02-animals.jpg",
+      "w": 960,
+      "h": 640,
+      "by": "Sanjay Acharya",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Glass_frogs.jpg"
+    },
+    "source": {
+      "name": "Britannica",
+      "url": "https://www.britannica.com/animal/glass-frog"
+    },
+    "topic": "Glass frogs"
+  },
+  "date": "2027-01-02",
+  "history": {
+    "check": [
+      "Strasbourg",
+      "July 1518",
+      "400 people",
+      "two months"
+    ],
+    "fact": "In 1518, hundreds of people in Strasbourg danced for days and could not stop.",
+    "more": "It began in July 1518 when a woman started dancing in the street. City leaders thought more dancing was the cure, so they hired musicians. That made it worse. About 400 people joined in before it faded in early September.",
+    "photo": {
+      "file": "File:Dance at Molenbeek.jpg",
+      "alt": "An old painting of people dancing outdoors while 2 men play bagpipes, a picture linked to dancing mania",
+      "saved": "2027-01-02-history.jpg",
+      "w": 960,
+      "h": 486,
+      "by": "Pieter Brueghel the Younger",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Dance_at_Molenbeek.jpg"
+    },
+    "source": {
+      "name": "Britannica",
+      "url": "https://www.britannica.com/print/article/2099422"
+    },
+    "topic": "Dancing plague of 1518"
+  },
+  "inventions": {
+    "check": [
+      "1948",
+      "microscope",
+      "hooks",
+      "velours"
+    ],
+    "fact": "Velcro came from burrs stuck to a man's clothes and his dog's fur.",
+    "more": "In 1948, Swiss engineer George de Mestral looked at burrs under a microscope. Each one was covered with tiny hooks that grabbed loops in cloth and fur. It took him nearly a decade to copy that trick with nylon hooks and loops.",
+    "photo": {
+      "file": "File:Bur Macro BlackBg.jpg",
+      "alt": "A burr shown very close up against a black background, covered in tiny hooks",
+      "saved": "2027-01-02-inventions.jpg",
+      "w": 960,
+      "h": 774,
+      "by": "Zephyris",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bur_Macro_BlackBg.jpg"
+    },
+    "source": {
+      "name": "Smithsonian",
+      "url": "https://invention.si.edu/invention-stories/george-de-mestral-velcror-inventor"
+    },
+    "topic": "Velcro and burrs"
+  },
+  "society": {
+    "check": [
+      "3.3 million",
+      "5.6 million",
+      "December 2020"
+    ],
+    "fact": "Finland has 3.3 million saunas for only 5.6 million people.",
+    "more": "For many Finns, a sauna is part of weekly life, at home, at a cottage, or with friends. Water poured on hot rocks makes steam. In December 2020, Unesco added sauna culture in Finland to its heritage list.",
+    "photo": {
+      "file": "File:Smoke Sauna (395139052).jpg",
+      "alt": "A small log smoke sauna building in Finland, with snow on its roof",
+      "saved": "2027-01-02-society.jpg",
+      "w": 960,
+      "h": 720,
+      "by": "Timo Newton-Syms from Chalfont St Giles, Bucks, UK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Smoke_Sauna_(395139052).jpg"
+    },
+    "source": {
+      "name": "thisisFINLAND",
+      "url": "https://finland.fi/life-society/unesco-highlights-the-intangible-but-very-real-spirit-of-finnish-sauna-culture/"
+    },
+    "topic": "Finland's saunas"
+  }
+}
