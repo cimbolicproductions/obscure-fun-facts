@@ -9,6 +9,7 @@
     "fill": "node scripts/fill.mjs",
     "check": "node scripts/check.mjs",
     "test": "node --test",
+    "live": "node scripts/live.mjs",
     "build": "node scripts/build.mjs",
     "dev": "node scripts/serve.mjs"
   }

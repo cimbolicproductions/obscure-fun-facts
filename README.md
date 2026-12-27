@@ -21,6 +21,7 @@ Part of [Homeschool Tools](https://cimbolicproductions.github.io/homeschool-tool
 | `npm run fill -- 2027-01-02` | Checks that day's sources and saves its photos with credits |
 | `npm run check` | Checks every fact |
 | `npm test` | Tests the page logic, the checker and the build |
+| `npm run live -- 2027-01-02` | Proves that day is on the live site |
 | `npm run dev` | Shows the site at http://localhost:4180 |
 
 Needs Node 20 or newer. There is nothing to install. `test/page.py` checks the page in a real browser and needs Python with Playwright.

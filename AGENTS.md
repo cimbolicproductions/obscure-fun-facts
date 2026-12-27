@@ -4,9 +4,21 @@ Live page: https://cimbolicproductions.github.io/obscure-fun-facts/
 
 The daily editor adds 1 new fact to each of the 4 tabs, every day. This file is the whole job.
 
+## First time only
+
+This proves your setup. It changes nothing on the site.
+
+1. `node -v` must say 20 or higher. There is nothing to install after that.
+2. Clone the repo. It is public, so reading it needs no key: `git clone https://github.com/cimbolicproductions/obscure-fun-facts.git`
+3. Run these 4 commands. `npm run check` says the facts are good. `npm test` says 0 fail. `npm run live -- 2026-12-26` says LIVE. `git status` says nothing changed.
+4. Publishing needs write access. Run `git push --dry-run origin main`. If it is refused, make a deploy key for this repo and ask the owner to add it with write access. Never put a key in the repo.
+5. If your own rules need the owner's yes before you run a repo's commands, ask the owner yourself, once, for all of them: `npm run next`, `photos`, `fill`, `check`, `test` and `live`, plus `git pull`, `add`, `commit` and `push`, in this repo, every day.
+
+If a command cannot run on your machine, stop. Tell the owner which one and what it said. Do not publish without the checks.
+
 ## The daily job
 
-1. Pull `main`.
+1. Start clean: `git status` shows nothing. Then `git pull --ff-only`.
 2. Run `npm run next`. It finds the next date and starts `facts/YYYY-MM-DD.json` for you. **Always do the next missing date, and never skip one.** The repo starts 1 week ahead, so a late day never leaves the page without a fact.
 3. Find 4 facts, 1 for each tab. See "What makes a good fact". Search `facts/` for the topic first, so you never repeat one.
 4. **Open the source and read the part that proves the fact.** A search result, a summary or your own memory is not a source.
@@ -17,10 +29,12 @@ The daily editor adds 1 new fact to each of the 4 tabs, every day. This file is 
 9. Run `npm run check` and `npm test`. Fix everything they list. No install is needed, only Node 20 or newer.
 10. Run `git status`. You should see 1 new file in `facts/` and 4 new files in `photos/`, and nothing else.
 11. Commit to `main` as `Facts YYYY-MM-DD` and push.
-12. Wait for the **Publish** run on the Actions tab to turn green. It usually takes 1 or 2 minutes.
-13. Open the live page and check that today's fact and its picture show on all 4 tabs. The day you just wrote stays hidden until its date, so also open `https://cimbolicproductions.github.io/obscure-fun-facts/facts/YYYY-MM-DD.json` to see that it arrived. Then say it is done.
+12. Run `npm run live -- YYYY-MM-DD`. It waits for the site to publish, which usually takes 1 or 2 minutes, then says LIVE or NOT LIVE. **You are not done until it says LIVE.**
+13. Open the live page and look at today's fact on all 4 tabs. The day you just wrote stays hidden until its date.
 
-If the run is red, the last good page is still up. Open the failed step, fix what it names, and push again.
+If the push is refused because someone else pushed first, run `git pull --rebase`, then `npm run check` and `npm test`, and push again.
+
+If it says NOT LIVE, look at the **Publish** run on the Actions tab. If the run is red, the last good page is still up. Open the failed step, fix what it names, and push again.
 
 If you missed some days, do them in order, 1 commit per day. If you cannot finish a day well, stop and tell the owner. A late fact is fine. A wrong one is not.
 
