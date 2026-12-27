@@ -27,6 +27,7 @@ The strip behind the tabs is `#fdfefd`. All text is at least 4.5:1 against its p
 - **Stamp**: white paper with holes punched along the edge, drawn in CSS. It keeps the photo's own shape between 0.78 and 1.6.
 - **Postmark**: sits on the stamp's bottom right corner, tilted 11 degrees, in the page color.
 - **Long facts** on a small phone scroll down inside the page. The last line fades to show there is more.
+- **Name row**: the site name, then a plain "More tools" link to the Homeschool Tools hub. It stays on 1 line at every size.
 - **Bar**: 2 round arrows. Right goes to the next older fact. Left goes back to the newest. Between them, a line of holes with a small stamp that slides, to jump anywhere.
 
 ## Motion

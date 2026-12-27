@@ -31,6 +31,8 @@ a { color: inherit; }
 
 /* Index tabs. The open tab is the same sheet of color as the page. */
 .top { background: var(--paper); color: var(--night); display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; column-gap: 32px; padding: max(10px, env(safe-area-inset-top)) max(var(--edge), env(safe-area-inset-right)) 0 max(var(--edge), env(safe-area-inset-left)); }
+.name { display: flex; align-items: baseline; justify-content: space-between; gap: 18px; }
+.name a { color: inherit; font-size: .9375rem; white-space: nowrap; padding-block: 12px; margin-block: -12px; text-underline-offset: .25em; }
 h1 { font: 800 1.3rem/1.2 var(--text); letter-spacing: -.012em; padding-block: 6px 12px; }
 .tabs { display: flex; gap: 5px; }
 .tabs a {
@@ -113,6 +115,9 @@ body[data-tab='society'] .turn[aria-disabled='true'] { color: var(--on); }
 }
 
 @media (max-width: 360px) {
+  h1 { font-size: 1.125rem; }
+  .name { gap: 10px; }
+  .name a { font-size: .875rem; }
   .turn { width: 48px; height: 48px; }
   .bar { gap: 10px; }
   #where { font-size: .9375rem; }
@@ -123,6 +128,9 @@ body[data-tab='society'] .turn[aria-disabled='true'] { color: var(--on); }
   body { min-height: 300px; }
   .top { flex-direction: row; align-items: end; }
   h1 { font-size: 1.1rem; }
+  .top { column-gap: 14px; }
+  .name { gap: 12px; }
+  .name a { font-size: .8125rem; }
   .tabs a { min-height: 38px; } .tabs a[aria-current] { min-height: 44px; }
   .fact { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); align-items: start; padding-block: 16px; }
   .stamp { width: min(100%, calc(48svh * var(--shape))); }
