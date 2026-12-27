@@ -1,0 +1,102 @@
+{
+  "animals": {
+    "topic": "Horned lizards",
+    "fact": "Some horned lizards can shoot blood out of their eyes.",
+    "more": "The stream can travel up to 5 feet. It confuses an animal that wants to eat the lizard, and it tastes awful to dogs, cats and their wild cousins. Texas picked its own horned lizard as the state reptile.",
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Horned_lizard"
+    },
+    "check": [
+      "blood",
+      "5 ft",
+      "state reptile"
+    ],
+    "photo": {
+      "file": "File:Phrynosoma hernandesi - Flickr - aspidoscelis (11).jpg",
+      "alt": "A horned lizard with short spikes on its head, sitting on the ground in New Mexico",
+      "saved": "start-5-animals.jpg",
+      "w": 960,
+      "h": 640,
+      "by": "Patrick Alexander from Las Cruces, NM",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Phrynosoma_hernandesi_-_Flickr_-_aspidoscelis_(11).jpg"
+    }
+  },
+  "history": {
+    "topic": "Wojtek the bear",
+    "fact": "A bear served in the Polish army during World War II.",
+    "more": "Soldiers bought Wojtek as a cub in Iran and raised him. To get him on a ship to Italy, they signed him up as a private. He rose to corporal. After the war he lived at the zoo in Edinburgh, Scotland.",
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Wojtek_(bear)"
+    },
+    "check": [
+      "Edinburgh Zoo",
+      "corporal",
+      "private",
+      "Iran"
+    ],
+    "photo": {
+      "file": "File:Wojtek the bear.jpg",
+      "alt": "Wojtek the bear sitting up in front of a Polish soldier",
+      "saved": "start-5-history.jpg",
+      "w": 960,
+      "h": 1320,
+      "by": "Imperial War Museum",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Wojtek_the_bear.jpg"
+    }
+  },
+  "inventions": {
+    "topic": "Braille",
+    "fact": "Louis Braille was 15 when he worked out the dots that blind people read.",
+    "more": "He lost his sight after an accident with a sharp tool when he was 3. At school he learned about a code of raised dots by Charles Barbier. He made it smaller and simpler, and he finished the main idea in 1824.",
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Braille"
+    },
+    "check": [
+      "fifteen",
+      "1824",
+      "Barbier"
+    ],
+    "photo": {
+      "file": "File:Engraving of Louis Braille by Henri Thiriat (cropped).jpg",
+      "alt": "An old engraving of Louis Braille",
+      "saved": "start-5-inventions.jpg",
+      "w": 960,
+      "h": 1234,
+      "by": "Henri Thiriat",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Engraving_of_Louis_Braille_by_Henri_Thiriat_(cropped).jpg"
+    }
+  },
+  "society": {
+    "topic": "Scotland's unicorn",
+    "fact": "The national animal of Scotland is the unicorn.",
+    "more": "Unicorns stood on the Scottish royal coat of arms for hundreds of years. They are always shown in gold chains, maybe to say that only a king could tame one. When Scotland's king also took the throne of England, a lion replaced 1 of the unicorns.",
+    "source": {
+      "name": "National Trust for Scotland",
+      "url": "https://www.nts.org.uk/stories/the-unicorn-scotlands-national-animal"
+    },
+    "check": [
+      "national animal",
+      "gold chains",
+      "James VI",
+      "lion"
+    ],
+    "photo": {
+      "file": "File:Scottish arms,Stirling Castle.jpg",
+      "alt": "The Scottish royal arms at Stirling Castle, held up by 2 white unicorns",
+      "saved": "start-5-society.jpg",
+      "w": 960,
+      "h": 1280,
+      "by": "Sheila1988",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Scottish_arms,Stirling_Castle.jpg"
+    }
+  }
+}

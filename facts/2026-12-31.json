@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-31",
+  "animals": {
+    "topic": "The common swift",
+    "fact": "The common swift can stay in the air for 10 months without landing.",
+    "more": "Scientists in Sweden put tiny recorders on the birds to find out. A few of them never touched down between one nesting season and the next. Swifts catch their food in the air, and they may sleep up there too.",
+    "source": {
+      "name": "Audubon",
+      "url": "https://www.audubon.org/news/the-common-swift-new-record-holder-longest-uninterrupted-flight"
+    },
+    "check": [
+      "10 months",
+      "swift",
+      "Sweden"
+    ],
+    "photo": {
+      "file": "File:Common Swift 2025 07 18 02 (cropped).jpg",
+      "alt": "A common swift in flight with its long curved wings spread",
+      "saved": "2026-12-31-animals.jpg",
+      "w": 960,
+      "h": 964,
+      "by": "Alexis Lours",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Common_Swift_2025_07_18_02_(cropped).jpg"
+    }
+  },
+  "history": {
+    "topic": "Oxford and the Aztecs",
+    "fact": "Oxford University is older than the Aztec Empire.",
+    "more": "People were teaching at Oxford by 1096. The Aztecs founded their capital, Tenochtitlán, in 1325, which is 229 years later. Mexico City stands on the same spot today.",
+    "source": {
+      "name": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/oxford-university-is-older-than-the-aztecs-1529607/"
+    },
+    "check": [
+      "1096",
+      "1325"
+    ],
+    "photo": {
+      "file": "File:Templo Mayor in Mexico-Tenochtitlan 16th century (illustration 1900).jpg",
+      "alt": "A 1900 drawing of the Great Temple in Tenochtitlán, the Aztec capital",
+      "saved": "2026-12-31-history.jpg",
+      "w": 960,
+      "h": 621,
+      "by": "Attributed to Diego Rivera",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Templo_Mayor_in_Mexico-Tenochtitlan_16th_century_(illustration_1900).jpg"
+    }
+  },
+  "inventions": {
+    "topic": "The microwave oven",
+    "fact": "A candy bar melting in a pocket led to the microwave oven.",
+    "more": "Engineer Percy Spencer was working on radar in 1945 when the candy in his pocket melted. He tried popcorn next, and it popped. The first oven for sale came out in 1947. It was almost 6 feet tall and weighed about 750 pounds.",
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Microwave_oven"
+    },
+    "check": [
+      "Percy Spencer",
+      "popcorn",
+      "1947",
+      "750"
+    ],
+    "photo": {
+      "file": "File:Raytheon RadaRange NS Savannah MD1.jpg",
+      "alt": "A tall steel Radarange, an early microwave oven, on the ship NS Savannah",
+      "saved": "2026-12-31-inventions.jpg",
+      "w": 960,
+      "h": 1409,
+      "by": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Raytheon_RadaRange_NS_Savannah_MD1.jpg"
+    }
+  },
+  "society": {
+    "topic": "The 12 grapes",
+    "fact": "In Spain, people eat 12 grapes at midnight on New Year's Eve.",
+    "more": "They eat 1 grape each time the clock strikes, for good luck in the new year. The custom goes back to at least 1895. It caught on in 1909, when growers near Alicante had a big harvest to sell.",
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Twelve_Grapes"
+    },
+    "check": [
+      "1895",
+      "1909",
+      "Alicante"
+    ],
+    "photo": {
+      "file": "File:Real Casa de Correos - 03.jpg",
+      "alt": "The clock tower at Puerta del Sol in Madrid, where people count down to midnight",
+      "saved": "2026-12-31-society.jpg",
+      "w": 960,
+      "h": 1280,
+      "by": "Carlos Delgado",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Real_Casa_de_Correos_-_03.jpg"
+    }
+  }
+}

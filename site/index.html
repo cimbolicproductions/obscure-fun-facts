@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Obscure Fun Facts</title>
+  <meta name="description" content="4 new facts a day about animals, history, inventions and society. Swipe back through every one so far. Free, with a source for each.">
+  <meta name="theme-color" content="#0b6b58">
+  <link rel="canonical" href="https://cimbolicproductions.github.io/obscure-fun-facts/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Obscure Fun Facts">
+  <meta property="og:description" content="4 new facts a day about animals, history, inventions and society.">
+  <meta property="og:url" content="https://cimbolicproductions.github.io/obscure-fun-facts/">
+  <meta property="og:image" content="https://cimbolicproductions.github.io/obscure-fun-facts/images/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="4 postage stamps, 1 each for animals, history, inventions and society.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/besley.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body data-tab="animals">
+  <header class="top">
+    <h1>Obscure Fun Facts</h1>
+    <nav class="tabs" id="tabs" aria-label="Kinds of facts">
+      <a href="#/animals" data-tab="animals">Animals</a>
+      <a href="#/history" data-tab="history">History</a>
+      <a href="#/inventions" data-tab="inventions">Inventions</a>
+      <a href="#/society" data-tab="society">Society</a>
+    </nav>
+  </header>
+  <main id="facts" class="facts" aria-label="Facts, newest first">
+    <noscript><p class="note">Turn on JavaScript to see the facts, then load this page again.</p></noscript>
+  </main>
+  <footer class="bar" id="bar" hidden>
+    <button class="turn" id="newer" type="button" aria-label="Newer fact">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5m6.5-6.5L5 12l6.5 6.5"/></svg>
+    </button>
+    <div class="place">
+      <p id="where"><b id="when"></b> <span id="count"></span></p>
+      <input id="jump" type="range" min="0" step="1" value="0" aria-label="Jump to a fact">
+    </div>
+    <button class="turn" id="older" type="button" aria-label="Next fact">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6.5-6.5L19 12l-6.5 6.5"/></svg>
+    </button>
+  </footer>
+  <p class="unseen" id="say" role="status"></p>
+</body>
+</html>

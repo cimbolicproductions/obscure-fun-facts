@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-26",
+  "animals": {
+    "topic": "Reindeer eyes",
+    "fact": "A reindeer's eyes turn from gold in summer to blue in winter.",
+    "more": "The change happens in a layer at the back of the eye that works like a mirror. In the dark months it makes the eyes at least 1,000 times more sensitive to light. That helps reindeer see through the long Arctic night.",
+    "source": {
+      "name": "National Geographic",
+      "url": "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter"
+    },
+    "check": [
+      "blue",
+      "winter",
+      "sensitive"
+    ],
+    "photo": {
+      "file": "File:Svalbardrein pho.jpg",
+      "alt": "A reindeer with big antlers walking on a hillside in Svalbard, Norway",
+      "saved": "2026-12-26-animals.jpg",
+      "w": 960,
+      "h": 667,
+      "by": "Per Harald Olsen",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Svalbardrein_pho.jpg"
+    }
+  },
+  "history": {
+    "topic": "Army camels",
+    "fact": "The U.S. Army once kept a herd of camels in Texas.",
+    "more": "The first ones landed at Indianola, Texas in 1856, and the Army kept them at Camp Verde, northwest of San Antonio. They could carry heavy loads across dry land. The Civil War ended the test, and the camels were sold off.",
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/United_States_Camel_Corps"
+    },
+    "check": [
+      "Camp Verde",
+      "Indianola",
+      "1856"
+    ],
+    "photo": {
+      "file": "File:Heap - Embarkation of Camels.png",
+      "alt": "An 1850s drawing of men pulling a camel up to a ship for the U.S. Army",
+      "saved": "2026-12-26-history.png",
+      "w": 960,
+      "h": 547,
+      "by": "Gwinn Heap",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Heap_-_Embarkation_of_Camels.png"
+    }
+  },
+  "inventions": {
+    "topic": "Bubble Wrap",
+    "fact": "Bubble Wrap started out as a failed try at wallpaper.",
+    "more": "In 1957, 2 inventors in New Jersey sealed plastic shower curtains together and trapped air bubbles between them. They wanted wallpaper with texture, and it flopped. A few years later they tried it as packing, and IBM used it to protect its new computers.",
+    "source": {
+      "name": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/innovation/accidental-invention-bubble-wrap-180971325/"
+    },
+    "check": [
+      "wallpaper",
+      "1957",
+      "shower curtain",
+      "IBM"
+    ],
+    "photo": {
+      "file": "File:Bubble Wrap.jpg",
+      "alt": "A close look at a sheet of clear Bubble Wrap",
+      "saved": "2026-12-26-inventions.jpg",
+      "w": 960,
+      "h": 720,
+      "by": "Consequencefree",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Bubble_Wrap.jpg"
+    }
+  },
+  "society": {
+    "topic": "Rjukan sun mirrors",
+    "fact": "A town in Norway uses giant mirrors to light up its square in winter.",
+    "more": "Rjukan sits so deep in a valley that the sun does not reach it from September to March. So the town put 3 mirrors on the mountain, about 450 meters above the square. They turn with the sun and shine a patch of light on the people below. The idea dates back to 1913.",
+    "source": {
+      "name": "Visit Rjukan",
+      "url": "https://www.visitrjukan.com/en/p/the-giant-sun-mirrors-in-rjukan/"
+    },
+    "check": [
+      "1913",
+      "450",
+      "mirrors"
+    ],
+    "photo": {
+      "file": "File:P1000747Rjukan.JPG",
+      "alt": "The town of Rjukan at the bottom of a deep valley in Norway",
+      "saved": "2026-12-26-society.jpg",
+      "w": 960,
+      "h": 720,
+      "by": "G.Lanting",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:P1000747Rjukan.JPG"
+    }
+  }
+}

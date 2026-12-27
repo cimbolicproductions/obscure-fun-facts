@@ -1,0 +1,102 @@
+{
+  "animals": {
+    "topic": "Sea otter pockets",
+    "fact": "Sea otters carry snacks in pockets under their arms.",
+    "more": "The pockets are folds of loose skin under each front leg. An otter stashes food in them on a dive, so its paws are free to hunt for more. Then it floats on its back to eat, and it may use a rock to crack open a shell.",
+    "source": {
+      "name": "Monterey Bay Aquarium",
+      "url": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/sea-otter"
+    },
+    "check": [
+      "pockets",
+      "loose skin",
+      "forearm",
+      "rock"
+    ],
+    "photo": {
+      "file": "File:Sea Otter (Enhydra lutris) (25169790524).jpg",
+      "alt": "A sea otter floating on its back in Morro Bay, California",
+      "saved": "start-3-animals.jpg",
+      "w": 960,
+      "h": 780,
+      "by": "Marshal Hedin from San Diego",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sea_Otter_(Enhydra_lutris)_(25169790524).jpg"
+    }
+  },
+  "history": {
+    "topic": "Roman laundry",
+    "fact": "Ancient Romans washed their clothes in old urine.",
+    "more": "Urine turns into ammonia as it sits, and ammonia lifts out dirt and grease. Roman laundries collected it from public pots. It was so useful that the government taxed it.",
+    "source": {
+      "name": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/from-gunpowder-to-teeth-whitener-the-science-behind-historic-uses-of-urine-442390/"
+    },
+    "check": [
+      "ammonia",
+      "Roman",
+      "tax"
+    ],
+    "photo": {
+      "file": "File:Pompeii - Fullonica of Veranius Hypsaeus 1 - MAN.jpg",
+      "alt": "A wall painting from a laundry in Pompeii of workers brushing cloth and carrying a drying frame",
+      "saved": "start-3-history.jpg",
+      "w": 960,
+      "h": 890,
+      "by": "WolfgangRieger",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Pompeii_-_Fullonica_of_Veranius_Hypsaeus_1_-_MAN.jpg"
+    }
+  },
+  "inventions": {
+    "topic": "The QR code",
+    "fact": "The look of the QR code came from a board game.",
+    "more": "Masahiro Hara's team at Denso Wave in Japan made the code in 1994 to keep track of car parts. The pattern of dark and light squares was inspired by the black and white stones in the game of Go.",
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/QR_code"
+    },
+    "check": [
+      "Go board",
+      "1994",
+      "Masahiro Hara",
+      "Denso Wave"
+    ],
+    "photo": {
+      "file": "File:FloorGoban.JPG",
+      "alt": "A game of Go, with black and white stones on a wooden board",
+      "saved": "start-3-inventions.jpg",
+      "w": 960,
+      "h": 930,
+      "by": "Goban1",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:FloorGoban.JPG"
+    }
+  },
+  "society": {
+    "topic": "Stone money",
+    "fact": "On the island of Yap, a stone at the bottom of the sea still counts as money.",
+    "more": "Yap's stone coins can be 12 feet wide, so people rarely move them. Everyone just remembers who owns each one. A big stone once sank on its way to the island, and people went on trading it anyway.",
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rai_stones"
+    },
+    "check": [
+      "Yap",
+      "sea",
+      "own"
+    ],
+    "photo": {
+      "file": "File:StoneMoney.JPG",
+      "alt": "A big round stone with a hole in the middle, used as money on Yap",
+      "saved": "start-3-society.jpg",
+      "w": 960,
+      "h": 720,
+      "by": "Peter2pan",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:StoneMoney.JPG"
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-28",
+  "animals": {
+    "topic": "Bracken Cave",
+    "fact": "A cave near San Antonio fills up with 20 million bats every summer.",
+    "more": "Bracken Cave holds the largest bat colony in the world. Mexican free-tailed bat mothers come there to have their pups. After sunset they pour out of the cave to hunt insects.",
+    "source": {
+      "name": "Bat Conservation International",
+      "url": "https://www.batcon.org/visit/bracken-cave-preserve/"
+    },
+    "check": [
+      "20 million",
+      "largest",
+      "free-tailed"
+    ],
+    "photo": {
+      "file": "File:Mexican free-tailed bats exiting Bracken Bat Cave (8006833815).jpg",
+      "alt": "Hundreds of bats flying out of Bracken Cave in Texas against a blue evening sky",
+      "saved": "2026-12-28-animals.jpg",
+      "w": 960,
+      "h": 640,
+      "by": "U.S. Fish and Wildlife Service Headquarters",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Mexican_free-tailed_bats_exiting_Bracken_Bat_Cave_(8006833815).jpg"
+    }
+  },
+  "history": {
+    "topic": "Rebecca the raccoon",
+    "fact": "A raccoon sent to be Thanksgiving dinner became a White House pet.",
+    "more": "A supporter in Mississippi gave her to President Calvin Coolidge in 1926 and suggested he eat her. The family kept her and named her Rebecca. She got a collar that said White House Raccoon, and she liked to play in the bathtub with a bar of soap.",
+    "source": {
+      "name": "White House Historical Association",
+      "url": "https://www.whitehousehistory.org/raccoons-at-the-white-house"
+    },
+    "check": [
+      "Rebecca",
+      "Thanksgiving",
+      "bathtub",
+      "1926"
+    ],
+    "photo": {
+      "file": "File:Grace Coolidge and Rebecca.jpg",
+      "alt": "First Lady Grace Coolidge holding Rebecca the raccoon outdoors",
+      "saved": "2026-12-28-history.jpg",
+      "w": 960,
+      "h": 1189,
+      "by": "Unknown author",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Grace_Coolidge_and_Rebecca.jpg"
+    }
+  },
+  "inventions": {
+    "topic": "The can opener",
+    "fact": "Canned food was around for almost 50 years before the can opener.",
+    "more": "Early cans were thick, and some came with orders to use a hammer and chisel. Ezra Warner got a U.S. patent for a can opener on January 5, 1858. It took thinner cans to make a home can opener work well.",
+    "source": {
+      "name": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/why-can-opener-wasnt-invented-until-almost-50-years-after-can-180964590/"
+    },
+    "check": [
+      "chisel",
+      "1858",
+      "Warner"
+    ],
+    "photo": {
+      "file": "File:Arabia Steamboat Museum - Kansas City, MO - DSC07336.JPG",
+      "alt": "An old peach can with its lid cut open, from a steamboat that sank in 1856",
+      "saved": "2026-12-28-inventions.jpg",
+      "w": 960,
+      "h": 1280,
+      "by": "Daderot",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Arabia_Steamboat_Museum_-_Kansas_City,_MO_-_DSC07336.JPG"
+    }
+  },
+  "society": {
+    "topic": "Swiss guinea pigs",
+    "fact": "In Switzerland, it is against the law to keep just 1 guinea pig.",
+    "more": "Guinea pigs live in groups, and Swiss law says they must have company. When 1 of a pair dies, its owner can rent a new friend for the one that is left.",
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Guinea_pig"
+    },
+    "check": [
+      "Switzerland",
+      "illegal",
+      "rent"
+    ],
+    "photo": {
+      "file": "File:Pair of cute guinea pigs (50716032721).jpg",
+      "alt": "A pair of brown guinea pigs side by side in the hay",
+      "saved": "2026-12-28-society.jpg",
+      "w": 960,
+      "h": 640,
+      "by": "Jernej Furman from Slovenia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pair_of_cute_guinea_pigs_(50716032721).jpg"
+    }
+  }
+}

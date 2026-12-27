@@ -1,0 +1,103 @@
+{
+  "animals": {
+    "topic": "Pistol shrimp",
+    "fact": "The pistol shrimp can stun a fish with a bubble.",
+    "more": "It snaps its big claw so fast that a bubble shoots out and collapses with a loud crack. For a moment, the inside of the bubble may be almost as hot as the surface of the sun. The whole shrimp is only an inch or 2 long.",
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Alpheidae"
+    },
+    "check": [
+      "bubble",
+      "stun",
+      "snap"
+    ],
+    "photo": {
+      "file": "File:Alpheidae (MNHN-IU-2010-5188).jpeg",
+      "alt": "A pistol shrimp with one claw much bigger than the other",
+      "saved": "start-4-animals.jpg",
+      "w": 960,
+      "h": 638,
+      "by": "Chan T. Y. & Lin C. W.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Alpheidae_(MNHN-IU-2010-5188).jpeg"
+    }
+  },
+  "history": {
+    "topic": "Bread from Herculaneum",
+    "fact": "A loaf of bread from the year 79 still has a name stamped on it.",
+    "more": "The eruption of Mount Vesuvius buried the loaf in the town of Herculaneum and turned it to charcoal. The stamp names Celer, a man enslaved by Quintus Granius Verus. People marked their loaves because many of them shared 1 oven.",
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Herculaneum_loaf"
+    },
+    "check": [
+      "Celer",
+      "Granius Verus",
+      "communal bakery"
+    ],
+    "photo": {
+      "file": "File:Two figs and a loaf of bread, the most modest and frugal of foods - wall painting from Herculaneum, buried by Vesuvius' eruption on 79 AD (38846553561).jpg",
+      "alt": "A Roman wall painting from Herculaneum of a round loaf of bread and 2 figs",
+      "saved": "start-4-history.jpg",
+      "w": 960,
+      "h": 948,
+      "by": "Carlo Raso from Naples, Italy",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Two_figs_and_a_loaf_of_bread,_the_most_modest_and_frugal_of_foods_-_wall_painting_from_Herculaneum,_buried_by_Vesuvius%27_eruption_on_79_AD_(38846553561).jpg"
+    }
+  },
+  "inventions": {
+    "topic": "Play-Doh",
+    "fact": "Play-Doh started out as wallpaper cleaner.",
+    "more": "Families used to roll it over their walls to lift off soot from coal heat. When homes changed to cleaner heat, few people needed it. Then a nursery school teacher tried it with her class, and the kids loved it. She thought up the name Play-Doh too.",
+    "source": {
+      "name": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/innovation/accidental-invention-play-doh-180973527/"
+    },
+    "check": [
+      "wallpaper",
+      "coal",
+      "soot",
+      "teacher"
+    ],
+    "photo": {
+      "file": "File:Playdoh.jpg",
+      "alt": "Green Play-Doh next to its can and a plastic mold",
+      "saved": "start-4-inventions.jpg",
+      "w": 960,
+      "h": 759,
+      "by": "Larry D. Moore",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Playdoh.jpg"
+    }
+  },
+  "society": {
+    "topic": "The town in a tower",
+    "fact": "In Whittier, Alaska, almost everyone lives in the same building.",
+    "more": "Begich Towers is 14 stories tall. The town had 272 people in 2020. A tunnel runs from the tower to the school, so kids can get to class without stepping out in the snow.",
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Whittier,_Alaska"
+    },
+    "check": [
+      "Begich Towers",
+      "272",
+      "tunnel",
+      "school"
+    ],
+    "photo": {
+      "file": "File:Begich Towers Condominium (Whittier, Alaska).jpg",
+      "alt": "Begich Towers, a tall pink, white and blue building near the water in Whittier, Alaska",
+      "saved": "start-4-society.jpg",
+      "w": 960,
+      "h": 686,
+      "by": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Begich_Towers_Condominium_(Whittier,_Alaska).jpg"
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "animals": {
+    "topic": "Bees and zero",
+    "fact": "Honeybees seem to understand the idea of zero.",
+    "more": "In a 2018 study, bees learned to pick the card with fewer shapes on it. When they saw a blank card, they treated it as less than 1. A bee has fewer than 1 million brain cells. You have about 86,000 million.",
+    "source": {
+      "name": "RMIT University",
+      "url": "https://www.rmit.edu.au/news/all-news/2018/jun/honeybees-zero-in-on-nothing"
+    },
+    "check": [
+      "zero",
+      "neurons",
+      "86,000 million"
+    ],
+    "photo": {
+      "file": "File:Apis mellifera Western honey bee.jpg",
+      "alt": "A honeybee up close on a flower",
+      "saved": "start-1-animals.jpg",
+      "w": 960,
+      "h": 798,
+      "by": "Andreas Trepte",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Apis_mellifera_Western_honey_bee.jpg"
+    }
+  },
+  "history": {
+    "topic": "The lost days of 1582",
+    "fact": "In 1582, the day after October 4 was October 15.",
+    "more": "The old calendar had slowly slipped out of step with the seasons. Pope Gregory XIII fixed it by skipping 10 days. He also changed the leap year rule so it would not happen again. Most of the world uses his calendar now.",
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gregorian_calendar"
+    },
+    "check": [
+      "4 October 1582",
+      "15 October 1582",
+      "10 days"
+    ],
+    "photo": {
+      "file": "File:Lavinia Fontana - Portrait of Pope Gregory XIII.jpg",
+      "alt": "A painting of Pope Gregory XIII in a red cap and cape",
+      "saved": "start-1-history.jpg",
+      "w": 960,
+      "h": 1152,
+      "by": "Lavinia Fontana",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Lavinia_Fontana_-_Portrait_of_Pope_Gregory_XIII.jpg"
+    }
+  },
+  "inventions": {
+    "topic": "The fax machine",
+    "fact": "The fax machine was patented before the telephone.",
+    "more": "Scottish inventor Alexander Bain got a British patent for it on May 27, 1843. In 1865 a paid fax service opened between Paris and Lyon, using a machine by Giovanni Caselli. The telephone came about 11 years after that.",
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fax"
+    },
+    "check": [
+      "May 27, 1843",
+      "Caselli",
+      "11 years before"
+    ],
+    "photo": {
+      "file": "File:Pantelegrafo Caselli particolare Museo scienza e tecnologia Milano.jpg",
+      "alt": "A copy of Caselli's 1860s fax machine, with brass gears and arms, in a Milan museum",
+      "saved": "start-1-inventions.jpg",
+      "w": 960,
+      "h": 640,
+      "by": "Alessandro Nassiri for Museo nazionale scienza e tecnolog...",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pantelegrafo_Caselli_particolare_Museo_scienza_e_tecnologia_Milano.jpg"
+    }
+  },
+  "society": {
+    "topic": "Living root bridges",
+    "fact": "In northeast India, people grow bridges out of living tree roots.",
+    "more": "Khasi and Jaintia villagers guide the roots of rubber fig trees across a stream. It can take up to 15 years to finish a bridge. Some can hold 50 people at once, and a healthy one can last for centuries.",
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Living_root_bridge"
+    },
+    "check": [
+      "Khasi",
+      "15 years",
+      "50"
+    ],
+    "photo": {
+      "file": "File:Umshiang Double-Decker Root Bridge 01.jpg",
+      "alt": "A double bridge made of living roots, one level above the other, in Meghalaya, India",
+      "saved": "start-1-society.jpg",
+      "w": 960,
+      "h": 432,
+      "by": "Ganesh Mohan T",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Umshiang_Double-Decker_Root_Bridge_01.jpg"
+    }
+  }
+}

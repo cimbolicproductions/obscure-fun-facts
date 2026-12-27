@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-27",
+  "animals": {
+    "topic": "Wombat poop",
+    "fact": "Wombat poop comes out in the shape of a cube.",
+    "more": "Wombats leave their droppings around to mark their space, and flat sides may keep the cubes from rolling away. The shape forms in the last part of the gut. Some parts of its wall stretch more than others and press the poop into corners.",
+    "source": {
+      "name": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/how-wombats-make-their-cube-shaped-poop-180970847/"
+    },
+    "check": [
+      "cube",
+      "intestine",
+      "elastic"
+    ],
+    "photo": {
+      "file": "File:Wombat Faeces.jpg",
+      "alt": "A pile of wombat droppings shaped like cubes, found in Tasmania",
+      "saved": "2026-12-27-animals.jpg",
+      "w": 960,
+      "h": 778,
+      "by": "SojournerRL",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Wombat_Faeces.jpg"
+    }
+  },
+  "history": {
+    "topic": "Children sent by mail",
+    "fact": "In 1914, a family in Idaho mailed their daughter to her grandparents.",
+    "more": "May Pierstorff rode 73 miles on a mail train. Parcel Post was only a year old, and the postage cost less than a train ticket. A family in Ohio had already mailed their baby boy to his grandmother for 15 cents.",
+    "source": {
+      "name": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/brief-history-children-sent-through-mail-180959372/"
+    },
+    "check": [
+      "Pierstorff",
+      "73 miles",
+      "15 cents"
+    ],
+    "photo": {
+      "file": "File:Parcel Post 1912-13 issues.jpg",
+      "alt": "A set of 12 red U.S. Parcel Post stamps from 1912 and 1913",
+      "saved": "2026-12-27-history.jpg",
+      "w": 960,
+      "h": 489,
+      "by": "Bureau of Engraving and Printing; Composite photo and ima...",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Parcel_Post_1912-13_issues.jpg"
+    }
+  },
+  "inventions": {
+    "topic": "The first computer mouse",
+    "fact": "The first computer mouse was a wooden box with only 1 button.",
+    "more": "Doug Engelbart came up with the idea, and engineer Bill English built it in the 1960s at a lab in California. Thin wheels under the box rolled to track each move. There was no room for a second button.",
+    "source": {
+      "name": "Computer History Museum",
+      "url": "https://www.computerhistory.org/revolution/input-output/14/350"
+    },
+    "check": [
+      "Bill English",
+      "wooden",
+      "knife-edge wheels",
+      "one button"
+    ],
+    "photo": {
+      "file": "File:Douglas Engelbart's prototype mouse, angled - Computer History Museum.jpg",
+      "alt": "The first computer mouse, a small brown wooden box with a red button and a cord",
+      "saved": "2026-12-27-inventions.jpg",
+      "w": 960,
+      "h": 640,
+      "by": "Michael Hicks from Saint Paul, MN, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Douglas_Engelbart%27s_prototype_mouse,_angled_-_Computer_History_Museum.jpg"
+    }
+  },
+  "society": {
+    "topic": "Silbo Gomero",
+    "fact": "On an island in Spain, kids learn a whistled language at school.",
+    "more": "It is called Silbo Gomero, and people on La Gomera can whistle any message with it. 2 whistles stand for the 5 Spanish vowels, and 4 stand for the consonants. Schools have taught it since 1999, and almost everyone on the island understands it.",
+    "source": {
+      "name": "UNESCO",
+      "url": "https://ich.unesco.org/en/RL/whistled-language-of-the-island-of-la-gomera-canary-islands-the-silbo-gomero-00172"
+    },
+    "check": [
+      "1999",
+      "vowels",
+      "22,000"
+    ],
+    "photo": {
+      "file": "File:La Gomera-Agulo-16-Restaurant La Zula-Pfeifsprache-2015-gje.jpg",
+      "alt": "A woman on La Gomera whistling through her fingers with a hand cupped by her mouth",
+      "saved": "2026-12-27-society.jpg",
+      "w": 960,
+      "h": 691,
+      "by": "Gerd Eichmann",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:La_Gomera-Agulo-16-Restaurant_La_Zula-Pfeifsprache-2015-gje.jpg"
+    }
+  }
+}

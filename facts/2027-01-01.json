@@ -1,0 +1,105 @@
+{
+  "date": "2027-01-01",
+  "animals": {
+    "topic": "Greenland sharks",
+    "fact": "Greenland sharks live at least 250 years, and maybe more than 500.",
+    "more": "Scientists work out a shark's age from proteins in its eye that formed before it was born. These sharks grow very slowly. They are more than 100 years old before they can have pups.",
+    "source": {
+      "name": "NOAA",
+      "url": "https://oceanservice.noaa.gov/facts/greenland-shark.html"
+    },
+    "check": [
+      "250 years",
+      "500 years",
+      "century"
+    ],
+    "photo": {
+      "file": "File:Greenland shark profile.jpg",
+      "alt": "The gray head of a Greenland shark underwater near the ice in Canada",
+      "saved": "2027-01-01-animals.jpg",
+      "w": 960,
+      "h": 641,
+      "by": "Hemming1952",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Greenland_shark_profile.jpg"
+    }
+  },
+  "history": {
+    "topic": "Knocker-ups",
+    "fact": "Before cheap alarm clocks, workers in Britain paid a person to tap on their window.",
+    "more": "The people who did it were called knocker-ups, and they earned a few pence a week. Some used a long bamboo stick. Mary Smith of East London shot dried peas at the glass. In a few towns the job lasted until the early 1970s.",
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Knocker-up"
+    },
+    "check": [
+      "Mary Smith",
+      "dried peas",
+      "pence",
+      "1970s"
+    ],
+    "photo": {
+      "file": "File:Alarm clock on a chair (Unsplash).jpg",
+      "alt": "An alarm clock with 2 bells on top, the kind that put knocker-ups out of work",
+      "saved": "2027-01-01-history.jpg",
+      "w": 960,
+      "h": 640,
+      "by": "Szűcs László szucslaszlo",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Alarm_clock_on_a_chair_(Unsplash).jpg"
+    }
+  },
+  "inventions": {
+    "topic": "Earmuffs",
+    "fact": "A 15 year old with cold ears invented earmuffs.",
+    "more": "Chester Greenwood of Maine was ice skating in 1873 when his ears got too cold. He asked his grandmother to sew fur onto a wire frame. He went on to get a patent and make earmuffs for a living.",
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chester_Greenwood"
+    },
+    "check": [
+      "Maine",
+      "1873",
+      "grandmother",
+      "patent"
+    ],
+    "photo": {
+      "file": "File:Cold-Weather Ear Muffs 2017.jpg",
+      "alt": "A smiling woman in big black earmuffs",
+      "saved": "2027-01-01-inventions.jpg",
+      "w": 960,
+      "h": 1440,
+      "by": "Toglenn",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Cold-Weather_Ear_Muffs_2017.jpg"
+    }
+  },
+  "society": {
+    "topic": "Ethiopia's calendar",
+    "fact": "Ethiopia's calendar has 13 months.",
+    "more": "The first 12 have 30 days each. The last one has only 5 days, or 6 in a leap year. The calendar also runs 7 to 8 years behind ours, so January 1, 2027 is still in the year 2019 there. New Year's Day comes in September.",
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ethiopian_calendar"
+    },
+    "check": [
+      "thirty days",
+      "thirteenth month",
+      "September"
+    ],
+    "photo": {
+      "file": "File:Ethiopian New Year.jpg",
+      "alt": "A hillside of yellow wildflowers in Ethiopia, photographed around the new year",
+      "saved": "2027-01-01-society.jpg",
+      "w": 960,
+      "h": 1707,
+      "by": "Nati Tad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ethiopian_New_Year.jpg"
+    }
+  }
+}

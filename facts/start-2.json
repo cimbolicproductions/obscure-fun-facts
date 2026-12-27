@@ -1,0 +1,103 @@
+{
+  "animals": {
+    "topic": "Star-nosed moles",
+    "fact": "The star-nosed mole can smell underwater by blowing bubbles.",
+    "more": "It breathes out tiny bubbles onto an object, then sniffs them back in to pick up the scent. It can blow 8 to 12 of them in 1 second. The pink star has 22 arms, and they feel for food in the dark.",
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Star-nosed_mole"
+    },
+    "check": [
+      "bubbles",
+      "underwater",
+      "22"
+    ],
+    "photo": {
+      "file": "File:Condylura cristata (Ontario, Canada) 1.jpg",
+      "alt": "The pink nose of a star-nosed mole, with arms spread out like a star",
+      "saved": "start-2-animals.jpg",
+      "w": 960,
+      "h": 540,
+      "by": "Dan MacNeal",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Condylura_cristata_(Ontario,_Canada)_1.jpg"
+    }
+  },
+  "history": {
+    "topic": "Paul Revere's ride",
+    "fact": "Paul Revere never made it to Concord on his midnight ride.",
+    "more": "He got as far as Lexington on a borrowed horse and gave the warning there. On the road to Concord, a British patrol stopped him and 2 other riders. The other 2 got away. The soldiers held Revere and took his horse.",
+    "source": {
+      "name": "Paul Revere House",
+      "url": "https://www.paulreverehouse.org/the-real-story/"
+    },
+    "check": [
+      "Prescott",
+      "patrol",
+      "Lexington",
+      "borrowed"
+    ],
+    "photo": {
+      "file": "File:Paul Revere Equestrian Statue (2022).jpg",
+      "alt": "A statue of Paul Revere riding a horse in Boston",
+      "saved": "start-2-history.jpg",
+      "w": 960,
+      "h": 720,
+      "by": "Jhansen23",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Paul_Revere_Equestrian_Statue_(2022).jpg"
+    }
+  },
+  "inventions": {
+    "topic": "Shopping carts",
+    "fact": "Shoppers disliked the first shopping carts, so a store paid models to push them.",
+    "more": "Sylvan Goldman put carts in his Oklahoma grocery stores in 1937. Men thought carts looked too girly, and women said they looked like baby carriages. Once people saw the models using them, everyone wanted one.",
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shopping_cart"
+    },
+    "check": [
+      "Goldman",
+      "1937",
+      "models",
+      "Oklahoma"
+    ],
+    "photo": {
+      "file": "File:Shopping cart shepherd for Target jeh.jpg",
+      "alt": "A small electric tug pushing a long row of red shopping carts across a parking lot",
+      "saved": "start-2-inventions.jpg",
+      "w": 960,
+      "h": 687,
+      "by": "Jim.henderson",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Shopping_cart_shepherd_for_Target_jeh.jpg"
+    }
+  },
+  "society": {
+    "topic": "The border in Baarle",
+    "fact": "The border of Belgium and the Netherlands cuts through the middle of a front door.",
+    "more": "The house is in Baarle, a town split into dozens of small pieces of each country. It has 2 house numbers, 1 for each side. White crosses on the ground show people which country they are standing in.",
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Baarle-Nassau"
+    },
+    "check": [
+      "front door",
+      "two house numbers",
+      "Baarle-Hertog"
+    ],
+    "photo": {
+      "file": "File:Baarle-Nassau frontière café.jpg",
+      "alt": "White crosses mark the border past a cafe in Baarle, with NL on one side and B on the other",
+      "saved": "start-2-society.jpg",
+      "w": 960,
+      "h": 650,
+      "by": "Jérôme",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Baarle-Nassau_fronti%C3%A8re_caf%C3%A9.jpg"
+    }
+  }
+}

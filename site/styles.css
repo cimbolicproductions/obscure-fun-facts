@@ -1,0 +1,139 @@
+@font-face { font-family: Besley; src: url(fonts/besley.woff2) format('woff2'); font-weight: 400 800; font-display: swap; }
+@font-face { font-family: Archivo; src: url(fonts/archivo.woff2) format('woff2'); font-weight: 400 800; font-display: swap; }
+
+:root {
+  --paper: #fdfefd;
+  --night: #14201d;
+  --animals: #0b6b58;
+  --history: #b0301b;
+  --inventions: #2440a8;
+  --society: #f5b82e;
+  --out: cubic-bezier(.23, 1, .32, 1);
+  --edge: clamp(18px, 4.5vw, 72px);
+  --ui: Archivo, 'Helvetica Neue', Arial, sans-serif;
+  --text: Besley, 'Rockwell', Georgia, serif;
+}
+body[data-tab='animals'] { --ink: var(--animals); --on: #fff; }
+body[data-tab='history'] { --ink: var(--history); --on: #fff; }
+body[data-tab='inventions'] { --ink: var(--inventions); --on: #fff; }
+body[data-tab='society'] { --ink: var(--society); --on: #1d1503; }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { height: 100%; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; height: 100dvh; min-height: 420px; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; overflow: hidden;
+  background: var(--ink); color: var(--on); font: 500 1rem/1.5 var(--ui); overscroll-behavior: none;
+}
+h1, h2, p { margin: 0; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--on); outline-offset: 3px; }
+.unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Index tabs. The open tab is the same sheet of color as the page. */
+.top { background: var(--paper); color: var(--night); display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; column-gap: 32px; padding: max(10px, env(safe-area-inset-top)) max(var(--edge), env(safe-area-inset-right)) 0 max(var(--edge), env(safe-area-inset-left)); }
+h1 { font: 800 1.3rem/1.2 var(--text); letter-spacing: -.012em; padding-block: 6px 12px; }
+.tabs { display: flex; gap: 5px; }
+.tabs a {
+  --shade: var(--animals); display: grid; place-items: center; min-width: 116px; min-height: 46px; padding: 0 18px; border-radius: 9px 9px 0 0;
+  background: var(--shade); color: #fff; font-weight: 700; font-size: 1rem; text-decoration: none; margin-top: 8px; touch-action: manipulation;
+}
+.tabs a[data-tab='history'] { --shade: var(--history); }
+.tabs a[data-tab='inventions'] { --shade: var(--inventions); }
+.tabs a[data-tab='society'] { --shade: var(--society); color: #1d1503; }
+.tabs a[aria-current] { margin-top: 0; min-height: 54px; }
+.tabs a:focus-visible { outline-color: var(--night); outline-offset: -5px; outline: 3px solid currentColor; }
+@media (hover: hover) { .tabs a:not([aria-current]):hover { margin-top: 3px; min-height: 51px; } }
+
+/* 1 fact fills the page. The next one is a swipe or an arrow away. */
+.facts { display: flex; overflow: auto hidden; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; outline: none; }
+.facts::-webkit-scrollbar { display: none; }
+.slide { flex: 0 0 100%; min-width: 0; height: 100%; overflow: hidden auto; scroll-snap-align: start; scroll-snap-stop: always; display: grid; scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--on) 45%, transparent) transparent; mask-image: linear-gradient(#000 calc(100% - 30px), #0000); }
+.fact { margin: auto; width: 100%; max-width: 1400px; padding: 24px var(--edge) 34px; display: grid; gap: 22px; justify-items: center; }
+
+/* The stamp: white paper with holes punched along the edge. */
+.stamp { position: relative; margin: 0; width: min(100%, calc(36svh * var(--shape))); }
+.stamp .sheet {
+  --hole: 5px; display: block; padding: calc(var(--hole) * 2.5);
+  background:
+    linear-gradient(#fff 0 0) 50% / calc(100% - var(--hole) * 3) calc(100% - var(--hole) * 3) no-repeat,
+    radial-gradient(var(--hole), #0000 97%, #fff) calc(var(--hole) * -1.5) calc(var(--hole) * -1.5) / calc(var(--hole) * 3) calc(var(--hole) * 3) round;
+}
+.stamp img { display: block; width: 100%; height: auto; aspect-ratio: var(--shape); object-fit: cover; background: #dfe5e2; }
+.mark { position: absolute; right: -14px; bottom: -16px; width: clamp(92px, 27%, 138px); color: var(--on); transform: rotate(-11deg); }
+.mark circle:first-child { fill: var(--ink); }
+.mark .ring { fill: none; stroke: currentColor; stroke-width: 2.6; }
+.mark text { fill: currentColor; font-family: var(--ui); text-anchor: middle; }
+.mark .round { font-size: 11.5px; font-weight: 700; letter-spacing: 1.1px; }
+.mark .day { font-size: 17.5px; font-weight: 800; }
+.mark .year { font-size: 13px; font-weight: 700; }
+
+.words { max-width: 60ch; width: 100%; }
+.words h2 { font: 700 clamp(1.5rem, 1.05rem + 1.9vw, 2.75rem)/1.16 var(--text); letter-spacing: -.018em; text-wrap: balance; }
+.words .more { font: 450 clamp(1.0625rem, 1rem + .3vw, 1.25rem)/1.55 var(--text); margin-top: .85em; text-wrap: pretty; }
+.words .from { font-size: .9375rem; line-height: 1.5; margin-top: 1.3em; }
+.words .from a { text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.words .from a:hover { text-decoration-thickness: 2px; }
+.words .from span { display: block; }
+.note { margin: auto; padding: 32px var(--edge); max-width: 40ch; font: 600 1.25rem/1.45 var(--text); }
+.note button { display: block; margin-top: 18px; min-height: 48px; padding: 0 22px; border: 0; border-radius: 9px; background: var(--on); color: var(--ink); font: 700 1rem var(--ui); cursor: pointer; }
+
+/* Arrows, and a strip that jumps through every fact so far. */
+.bar { display: grid; grid-template-columns: auto minmax(0, 520px) auto; justify-content: center; align-items: center; gap: clamp(14px, 3vw, 28px); padding: 8px max(var(--edge), env(safe-area-inset-right)) max(14px, env(safe-area-inset-bottom)) max(var(--edge), env(safe-area-inset-left)); }
+.bar[hidden] { display: none; }
+.turn { width: 60px; height: 60px; display: grid; place-items: center; border: 0; border-radius: 50%; background: var(--on); color: var(--ink); cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; transition: transform 140ms var(--out); }
+body[data-tab='society'] .turn { color: var(--society); }
+.turn svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.turn:active { transform: scale(.95); }
+.turn[aria-disabled='true'] { background: none; color: var(--on); box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--on) 50%, transparent); cursor: default; transform: none; }
+body[data-tab='society'] .turn[aria-disabled='true'] { color: var(--on); }
+.turn[aria-disabled='true'] svg { opacity: .55; }
+.place { text-align: center; }
+#where { white-space: nowrap; font-size: 1rem; line-height: 1.3; font-feature-settings: 'tnum', 'lnum'; }
+#where b { font-weight: 800; }
+#where span::before { content: ''; display: inline-block; width: 4px; height: 4px; border-radius: 50%; background: currentColor; margin: 0 8px 3px 5px; }
+#jump { -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 34px; margin: 0; background: radial-gradient(circle, currentColor 1.6px, #0000 2px) 0 50% / 9px 9px round no-repeat; background-repeat: round no-repeat; color: var(--on); cursor: pointer; border-radius: 6px; touch-action: pan-y; }
+#jump::-webkit-slider-thumb { -webkit-appearance: none; width: 24px; height: 30px; border: 4px solid var(--on); border-radius: 4px; background: var(--ink); box-shadow: 0 0 0 4px var(--ink); }
+#jump::-moz-range-thumb { width: 16px; height: 22px; border: 4px solid var(--on); border-radius: 4px; background: var(--ink); box-shadow: 0 0 0 4px var(--ink); }
+
+@media (min-width: 860px) and (min-height: 480px) {
+  h1 { font-size: 1.6rem; padding-block: 12px 14px; }
+  .fact { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(40px, 5.5vw, 88px); align-items: center; padding-block: 34px; }
+  .stamp { justify-self: end; width: min(100%, calc(60svh * var(--shape))); }
+  .stamp .sheet { --hole: 7px; }
+  .bar { padding-bottom: 22px; }
+}
+@media (max-width: 620px) {
+  .top { flex-direction: column; align-items: stretch; }
+  h1 { padding-block: 4px 8px; }
+  .stamp { width: min(94%, calc(31svh * var(--shape))); }
+  .mark { right: -8px; }
+  .fact { gap: 20px; }
+  .tabs { gap: 3px; margin-inline: calc(var(--edge) * -1 + 8px); }
+  .tabs a { flex: 1 1 auto; min-width: 0; padding: 0 6px; font-size: .9375rem; }
+}
+
+@media (max-width: 360px) {
+  .turn { width: 48px; height: 48px; }
+  .bar { gap: 10px; }
+  #where { font-size: .9375rem; }
+}
+
+/* A phone on its side: the stamp and the words share the short space. */
+@media (max-height: 479px) and (min-width: 560px) {
+  body { min-height: 300px; }
+  .top { flex-direction: row; align-items: end; }
+  h1 { font-size: 1.1rem; }
+  .tabs a { min-height: 38px; } .tabs a[aria-current] { min-height: 44px; }
+  .fact { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); align-items: start; padding-block: 16px; }
+  .stamp { width: min(100%, calc(48svh * var(--shape))); }
+  .turn { width: 48px; height: 48px; } .bar { padding-block: 2px 8px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .tabs a { transition: margin-top 160ms var(--out), min-height 160ms var(--out); }
+  /* The 1 animation: the postmark lands when a tab opens. It never plays while turning pages. */
+  .land .mark { animation: land 240ms var(--out) 90ms backwards; }
+  @keyframes land { from { opacity: 0; transform: rotate(4deg) scale(1.28); } }
+}
+@media (forced-colors: active) { .turn, .tabs a { border: 1px solid ButtonText; } }
+@media print { body { height: auto; overflow: visible; } .bar { display: none; } }

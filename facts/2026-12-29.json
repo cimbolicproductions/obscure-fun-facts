@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-29",
+  "animals": {
+    "topic": "Frozen wood frogs",
+    "fact": "The wood frog freezes in winter, then thaws out and hops away.",
+    "more": "While it is frozen, it has no heartbeat and does not breathe. Its liver makes a flood of sugar that keeps its cells from freezing. In early spring the frog thaws and goes off to find a mate.",
+    "source": {
+      "name": "National Park Service",
+      "url": "https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm"
+    },
+    "check": [
+      "No heartbeat",
+      "glucose",
+      "thaw"
+    ],
+    "photo": {
+      "file": "File:Lithobates sylvaticus (Woodfrog).jpg",
+      "alt": "A small brown wood frog sitting up, with a dark patch behind its eye",
+      "saved": "2026-12-29-animals.jpg",
+      "w": 960,
+      "h": 656,
+      "by": "Brian Gratwicke",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lithobates_sylvaticus_(Woodfrog).jpg"
+    }
+  },
+  "history": {
+    "topic": "Olympic art medals",
+    "fact": "The Olympics used to give out medals for art.",
+    "more": "From 1912 to 1948, artists could win medals for painting, sculpture, music, writing and architecture. The work had to be about sports. Jean Jacoby of Luxembourg won gold in 1928 for a drawing of rugby players.",
+    "source": {
+      "name": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/when-the-olympics-gave-out-medals-for-art-6878965/"
+    },
+    "check": [
+      "1912",
+      "1948",
+      "Jacoby",
+      "architecture"
+    ],
+    "photo": {
+      "file": "File:Jean Jacoby - Autoportrait - 1935.jpg",
+      "alt": "Jean Jacoby, a gold medal artist, painted by himself in 1935",
+      "saved": "2026-12-29-history.jpg",
+      "w": 960,
+      "h": 1539,
+      "by": "Jean Jacoby",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Jean_Jacoby_-_Autoportrait_-_1935.jpg"
+    }
+  },
+  "inventions": {
+    "topic": "The Popsicle",
+    "fact": "An 11 year old invented the Popsicle by leaving his drink outside.",
+    "more": "In 1905, Frank Epperson mixed a powdered drink on his porch and left the stirring stick in it overnight. It froze solid. He called it the Epsicle and sold it at Neptune Beach, an amusement park in California, in 1923.",
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Popsicle_(brand)"
+    },
+    "check": [
+      "Epperson",
+      "Epsicle",
+      "1905",
+      "Neptune Beach"
+    ],
+    "photo": {
+      "file": "File:Cherry Popsicle (20913582635).jpg",
+      "alt": "A red cherry Popsicle with a riddle printed on its stick",
+      "saved": "2026-12-29-inventions.jpg",
+      "w": 960,
+      "h": 720,
+      "by": "Willis Lam",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Cherry_Popsicle_(20913582635).jpg"
+    }
+  },
+  "society": {
+    "topic": "Icelandic phone books",
+    "fact": "Phone books in Iceland list people by their first names.",
+    "more": "Most people in Iceland have no family name. The last name says who your father or mother is, so Jón's son is Jónsson and his daughter is Jónsdóttir. The phone book adds jobs to help tell people apart.",
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Icelandic_name"
+    },
+    "check": [
+      "telephone",
+      "first name",
+      "Jónsson",
+      "profession"
+    ],
+    "photo": {
+      "file": "File:Austurvöllur 2023.jpg",
+      "alt": "Austurvöllur, a green square in the middle of Reykjavik, Iceland",
+      "saved": "2026-12-29-society.jpg",
+      "w": 960,
+      "h": 559,
+      "by": "APK",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Austurv%C3%B6llur_2023.jpg"
+    }
+  }
+}

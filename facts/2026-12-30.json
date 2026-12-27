@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-30",
+  "animals": {
+    "topic": "Hoatzin chicks",
+    "fact": "Baby hoatzins have claws on their wings.",
+    "more": "Each wing has 2 claws. When danger comes near the nest, the chick drops into the water below and swims off. Then it uses its claws to climb back up. The claws are gone by the time it grows up.",
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hoatzin"
+    },
+    "check": [
+      "claws",
+      "swim",
+      "climb"
+    ],
+    "photo": {
+      "file": "File:Hoatzin chick.jpg",
+      "alt": "An old photo of a hoatzin chick climbing with its clawed wings",
+      "saved": "2026-12-30-animals.jpg",
+      "w": 960,
+      "h": 1253,
+      "by": "J. Arthur Thomson.",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Hoatzin_chick.jpg"
+    }
+  },
+  "history": {
+    "topic": "Saving the Eiffel Tower",
+    "fact": "The Eiffel Tower was supposed to be taken down in 1909.",
+    "more": "It was built for the 1889 World's Fair and was only meant to stand for 20 years. Radio saved it. The tower made a great antenna, so Paris let it stay.",
+    "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+    },
+    "check": [
+      "1909",
+      "1889",
+      "radio",
+      "20 years"
+    ],
+    "photo": {
+      "file": "File:Lightning striking the Eiffel Tower - NOAA.jpg",
+      "alt": "Lightning hitting the Eiffel Tower on a June night in 1902",
+      "saved": "2026-12-30-history.jpg",
+      "w": 960,
+      "h": 1454,
+      "by": "Gabriel Loppé",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg"
+    }
+  },
+  "inventions": {
+    "topic": "The name Bluetooth",
+    "fact": "Bluetooth is named after a king with a bad tooth.",
+    "more": "Harald Gormsson united Denmark and Norway in 958. He had a dead tooth that was dark blue, and it gave him his nickname. Engineers only meant to use the name until they had a better one. The logo joins the runes for his initials.",
+    "source": {
+      "name": "Bluetooth",
+      "url": "https://www.bluetooth.com/about-us/bluetooth-origin/"
+    },
+    "check": [
+      "Harald",
+      "958",
+      "placeholder",
+      "rune"
+    ],
+    "photo": {
+      "file": "File:Harald Blåtand (Roskilde Domkirke).JPG",
+      "alt": "A 1500s church painting of King Harald Bluetooth in Roskilde, Denmark",
+      "saved": "2026-12-30-inventions.jpg",
+      "w": 960,
+      "h": 1281,
+      "by": "Orf3us",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Harald_Bl%C3%A5tand_(Roskilde_Domkirke).JPG"
+    }
+  },
+  "society": {
+    "topic": "The day Samoa skipped",
+    "fact": "The country of Samoa never had a December 30, 2011.",
+    "more": "People went to bed on Thursday and woke up on Saturday. Samoa had moved to the other side of the International Date Line, so its week would match Australia and New Zealand. It had moved the opposite way 119 years before.",
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.com/news/world-asia-16351377"
+    },
+    "check": [
+      "30 December",
+      "119 years",
+      "Australia"
+    ],
+    "photo": {
+      "file": "File:Central Bank of Samoa (2009).jpg",
+      "alt": "A white clock tower in Apia, the capital of Samoa",
+      "saved": "2026-12-30-society.jpg",
+      "w": 960,
+      "h": 720,
+      "by": "Stephen Glauser uploaded to Wikimedia Commons by Teinesavaii",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Central_Bank_of_Samoa_(2009).jpg"
+    }
+  }
+}
