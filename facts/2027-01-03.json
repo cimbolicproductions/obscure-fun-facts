@@ -1,0 +1,106 @@
+{
+  "animals": {
+    "check": [
+      "regenerate",
+      "spinal cord",
+      "scar tissue",
+      "Lake Xochimilco"
+    ],
+    "fact": "An axolotl can regrow a lost leg, and even parts of its heart and brain.",
+    "more": "This salamander is native to Lake Xochimilco in Mexico, and it reaches adulthood without going through metamorphosis. Its regrown parts form without scar tissue. Scientists at the lab study its cells to learn how its healing differs from healing in humans.",
+    "photo": {
+      "file": "File:Ambystoma mexicanum 1.jpg",
+      "alt": "A dark gray axolotl facing the camera in an aquarium, with feathery gills on the sides of its head",
+      "saved": "2027-01-03-animals.jpg",
+      "w": 960,
+      "h": 863,
+      "by": "Stan Shebs",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ambystoma_mexicanum_1.jpg"
+    },
+    "source": {
+      "name": "Marine Biological Laboratory",
+      "url": "https://www.mbl.edu/research/research-organisms/axolotl"
+    },
+    "topic": "Axolotl regrowth"
+  },
+  "date": "2027-01-03",
+  "history": {
+    "check": [
+      "August 27, 1896",
+      "40 minutes",
+      "shortest war",
+      "Zanzibar"
+    ],
+    "fact": "The Anglo-Zanzibar War of 1896 lasted no longer than 40 minutes.",
+    "more": "It began on August 27, 1896, after Prince Khalid seized the palace in Zanzibar and refused to leave by 9:00 am. British ships in the harbor opened fire at that hour. The firing stopped 40 minutes later, and a new sultan was named that same afternoon.",
+    "photo": {
+      "file": "File:The Crisis at Zanzibar, British War-Ships engaged in the Bombardment of the Sultan's Palace - ILN 1896.jpg",
+      "alt": "An 1896 newspaper drawing of British warships firing on the palace in Zanzibar",
+      "saved": "2027-01-03-history.jpg",
+      "w": 960,
+      "h": 658,
+      "by": "Fred T. Jane",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Crisis_at_Zanzibar,_British_War-Ships_engaged_in_the_Bombardment_of_the_Sultan%27s_Palace_-_ILN_1896.jpg"
+    },
+    "source": {
+      "name": "Britannica",
+      "url": "https://www.britannica.com/event/Anglo-Zanzibar-War"
+    },
+    "topic": "The 40 minute war"
+  },
+  "inventions": {
+    "check": [
+      "$15 debt",
+      "April 10, 1849",
+      "$400",
+      "twisting a piece of metal wire"
+    ],
+    "fact": "Walter Hunt invented the safety pin in 1849 because he owed a man $15.",
+    "more": "Hunt twisted a piece of metal wire until it formed a spring at 1 end and a clasp that covered the sharp point at the other. He patented it on April 10, 1849, then sold the rights for $400 and never earned another penny from it.",
+    "photo": {
+      "file": "File:Safety Pin.jpg",
+      "alt": "A single silver safety pin lying open, with its sharp point pointing away from the clasp",
+      "saved": "2027-01-03-inventions.jpg",
+      "w": 960,
+      "h": 702,
+      "by": "Haragayato",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Safety_Pin.jpg"
+    },
+    "source": {
+      "name": "Lemelson Center, MIT",
+      "url": "https://lemelson.mit.edu/resources/walter-hunt"
+    },
+    "topic": "The safety pin"
+  },
+  "society": {
+    "check": [
+      "Coober Pedy",
+      "live underground",
+      "About half",
+      "126 degrees Fahrenheit"
+    ],
+    "fact": "About half the people in Coober Pedy, Australia, live underground.",
+    "more": "The opal mining town sits in a hot desert where summer heat can reach 126 degrees. Homes, hotels and restaurants dug into the soft rock stay at an almost constant 73 degrees all year. Shafts to the surface bring in fresh air.",
+    "photo": {
+      "file": "File:Coober Pedy underground motel room, 2007.jpg",
+      "alt": "A motel room carved out of rock underground in Coober Pedy, with beds and rough stone walls and ceiling",
+      "saved": "2027-01-03-society.jpg",
+      "w": 960,
+      "h": 720,
+      "by": "Kerry Raymond",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Coober_Pedy_underground_motel_room,_2007.jpg"
+    },
+    "source": {
+      "name": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/keeping-it-cool-in-the-outback-152094"
+    },
+    "topic": "Coober Pedy dugouts"
+  }
+}
