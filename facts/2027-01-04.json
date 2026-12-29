@@ -1,0 +1,103 @@
+{
+  "animals": {
+    "check": [
+      "crop milk",
+      "mostly white",
+      "bright red"
+    ],
+    "fact": "Flamingo parents can turn mostly white while feeding their chicks.",
+    "more": "Both parents make a bright red liquid called crop milk in their throat and feed it bill to bill. The pink pigments in the milk come out of their own feathers, so parents fade as their chicks turn pink. Some parents keep feeding for more than 6 months.",
+    "photo": {
+      "file": "File:Plameňák kubánský a mládě.jpg",
+      "alt": "The head of a pink American flamingo beside its fluffy white chick in shallow water",
+      "saved": "2027-01-04-animals.jpg",
+      "w": 960,
+      "h": 678,
+      "by": "Pavel Vlček",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Plame%C5%88%C3%A1k_kub%C3%A1nsk%C3%BD_a_ml%C3%A1d%C4%9B.jpg"
+    },
+    "source": {
+      "name": "Smithsonian's National Zoo",
+      "url": "https://nationalzoo.si.edu/animals/news/practical-tips-anyone-currently-raising-nine-flamingo-chicks-same-time"
+    },
+    "topic": "Flamingo parents fade"
+  },
+  "date": "2027-01-04",
+  "history": {
+    "check": [
+      "75,000 eels annually",
+      "Harmston",
+      "1086 Domesday survey"
+    ],
+    "fact": "In 1086, one English village owed its earl 75,000 eels a year in rent.",
+    "more": "The Domesday survey recorded the rent for Harmston in Lincolnshire, owed to Earl Hugh of Chester. Coins were scarce, so landlords took goods instead of money. Eels were salted, smoked or dried, then handed over at the start of Lent.",
+    "photo": {
+      "file": "File:Anguilla anguilla on grass.jpg",
+      "alt": "A long dark European eel lying on green grass",
+      "saved": "2027-01-04-history.jpg",
+      "w": 960,
+      "h": 748,
+      "by": "Lex 1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Anguilla_anguilla_on_grass.jpg"
+    },
+    "source": {
+      "name": "BBC History Magazine",
+      "url": "https://www.historyextra.com/period/medieval/eels-medieval-life-eel-rent-economy/"
+    },
+    "topic": "Rent paid in eels"
+  },
+  "inventions": {
+    "check": [
+      "low-tack",
+      "1968",
+      "hymnal",
+      "1980"
+    ],
+    "fact": "A bookmark that kept falling out of a church hymnal led to the Post-it Note.",
+    "more": "In 1968, Spencer Silver made a low-tack glue that held pages together but let them pull apart without tearing. Years later, Art Fry sang in a church choir and saw that the weak glue could hold his bookmark in place. Post-it Notes went on sale nationwide in 1980.",
+    "photo": {
+      "file": "File:PostItNotePad.JPG",
+      "alt": "A small pad of yellow Post-it Notes",
+      "saved": "2027-01-04-inventions.jpg",
+      "w": 800,
+      "h": 600,
+      "by": "DangApricot (Erik Breedon)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:PostItNotePad.JPG"
+    },
+    "source": {
+      "name": "Lemelson Center, MIT",
+      "url": "https://lemelson.mit.edu/resources/art-fry-spencer-silver"
+    },
+    "topic": "The Post-it Note"
+  },
+  "society": {
+    "check": [
+      "Giethoorn has no roads",
+      "on foot or by boat",
+      "167 bridges"
+    ],
+    "fact": "The Dutch village of Giethoorn has no roads, so trips are made by boat.",
+    "more": "Cars must stay outside the village, and people reach their homes on foot or by boat along the canals. About 2,400 people live there, with some 500 to 600 boats and 167 bridges. It is often called the Venice of the Netherlands.",
+    "photo": {
+      "file": "File:Giethoorn Netherlands flckr05.jpg",
+      "alt": "A canal in Giethoorn lined with houses and green banks, with a small boat carrying 2 people",
+      "saved": "2027-01-04-society.jpg",
+      "w": 960,
+      "h": 720,
+      "by": "PhotoBobil",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Giethoorn_Netherlands_flckr05.jpg"
+    },
+    "source": {
+      "name": "Giethoorn.com",
+      "url": "https://giethoorn.com/en/5-awesome-things-to-do-in-giethoorn/"
+    },
+    "topic": "Giethoorn has no roads"
+  }
+}
