@@ -1,0 +1,102 @@
+{
+  "animals": {
+    "check": [
+      "do not eat the leaves",
+      "fungus gardens",
+      "eat the fungus"
+    ],
+    "fact": "Leaf-cutter ants do not eat the leaves they carry home to their nest.",
+    "more": "They cut leaves and grow fungus gardens on them, and then eat the fungus. Ants began farming about 50 million years ago, long before people did. Only 4 animal groups are known to farm: ants, termites, bark beetles and humans.",
+    "photo": {
+      "file": "File:Leaf cutter ants arp.jpg",
+      "alt": "Leaf-cutter ants carrying pieces of leaf along a rope",
+      "saved": "2027-01-05-animals.jpg",
+      "w": 960,
+      "h": 670,
+      "by": "Adrian Pingstone ( Arpingstone )",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Leaf_cutter_ants_arp.jpg"
+    },
+    "source": {
+      "name": "Smithsonian Institution",
+      "url": "https://www.si.edu/newsdesk/releases/new-research-smithsonians-national-museum-natural-history-reveals-ants-fungus-farmers"
+    },
+    "topic": "Leaf-cutter ant farmers"
+  },
+  "date": "2027-01-05",
+  "history": {
+    "check": [
+      "September 19, 1783",
+      "Palace of Versailles",
+      "wicker"
+    ],
+    "fact": "A sheep, a duck and a rooster were the first balloon passengers, in 1783.",
+    "more": "On September 19, 1783, the Montgolfier brothers sent the 3 animals up from the Palace of Versailles in France, tucked inside a cage made of wicker, while the royal family watched. All 3 survived, which helped show that balloon flight was safe for humans.",
+    "photo": {
+      "file": "File:A Monsieur de Faujas de St. Fond, de Plusieurs Accadémies - Expérience aërostatique, faite à Versailles le 19 septembre 1783 en présence de leurs Majestés, de la Famille royale et de plus de 130 milles... - btv1b55001609b.jpg",
+      "alt": "An old print of the Montgolfier balloon rising at Versailles on September 19, 1783, with a large crowd below",
+      "saved": "2027-01-05-history.jpg",
+      "w": 960,
+      "h": 739,
+      "by": "Unknown",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:A_Monsieur_de_Faujas_de_St._Fond,_de_Plusieurs_Accad%C3%A9mies_-_Exp%C3%A9rience_a%C3%ABrostatique,_faite_%C3%A0_Versailles_le_19_septembre_1783_en_pr%C3%A9sence_de_leurs_Majest%C3%A9s,_de_la_Famille_royale_et_de_plus_de_130_milles..._-_btv1b55001609b.jpg"
+    },
+    "source": {
+      "name": "Smithsonian Institution",
+      "url": "https://www.si.edu/object/nasm_A20000711000"
+    },
+    "topic": "First balloon passengers"
+  },
+  "inventions": {
+    "check": [
+      "Chang Heng",
+      "A.D. 132",
+      "eight dragon",
+      "400 miles away"
+    ],
+    "fact": "The earliest earthquake detector, made in 132, had 8 dragon heads.",
+    "more": "Chang Heng built the large urn in China. Below each dragon sat a toad with its mouth open toward the dragon. When an earthquake came, a dragon dropped a ball into a toad, and which toad caught it showed the direction of the shaking. It was reported to have detected a quake 400 miles away.",
+    "photo": {
+      "file": "File:The Chinese Museum Calgary Alberta (10046526726).jpg",
+      "alt": "A replica of an ancient Chinese seismoscope in a museum, with dragon heads around a bronze vessel",
+      "saved": "2027-01-05-inventions.jpg",
+      "w": 960,
+      "h": 640,
+      "by": "Thank you for visiting my page from Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Chinese_Museum_Calgary_Alberta_(10046526726).jpg"
+    },
+    "source": {
+      "name": "U.S. Geological Survey",
+      "url": "https://www.usgs.gov/faqs/what-was-first-instrument-actually-recorded-earthquake"
+    },
+    "topic": "The first seismoscope"
+  },
+  "society": {
+    "check": [
+      "without traffic lights",
+      "110,000 people",
+      "Wang Chhu valley"
+    ],
+    "fact": "Thimphu, the capital of Bhutan, is the only capital with no traffic lights.",
+    "more": "The city of about 110,000 people sits in the Himalayas and spreads along the Wang Chhu valley. Cars are now the main way many people there get around, which makes its lack of traffic lights even more unusual.",
+    "photo": {
+      "file": "File:Streetlife in Thimphu-Buthan-feve.jpg",
+      "alt": "A street in Thimphu, Bhutan, with cars and people and shops along the road",
+      "saved": "2027-01-05-society.jpg",
+      "w": 800,
+      "h": 533,
+      "by": "F. Eveleens",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Streetlife_in_Thimphu-Buthan-feve.jpg"
+    },
+    "source": {
+      "name": "Springer Nature",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-88974-5_121"
+    },
+    "topic": "Thimphu has no traffic lights"
+  }
+}
