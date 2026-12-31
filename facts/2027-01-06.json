@@ -1,0 +1,103 @@
+{
+  "animals": {
+    "check": [
+      "18 minutes",
+      "fructose",
+      "up to 300 individuals"
+    ],
+    "fact": "Naked mole-rats can survive for 18 minutes with no oxygen at all.",
+    "more": "They live in underground burrows in large colonies of up to 300, where oxygen can run low. When oxygen runs out, their bodies switch from using glucose to fructose, a fuel that does not need oxygen. They wake up when air returns, seemingly no worse for wear.",
+    "photo": {
+      "file": "File:Naked Mole Rat Eating.jpg",
+      "alt": "A naked mole-rat with wrinkled pink skin and large front teeth eating",
+      "saved": "2027-01-06-animals.jpg",
+      "w": 960,
+      "h": 807,
+      "by": "Ltshears - Trisha M Shears",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Naked_Mole_Rat_Eating.jpg"
+    },
+    "source": {
+      "name": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/naked-mole-rats-can-survive-18-minutes-without-oxygen-180963002/"
+    },
+    "topic": "Naked mole-rats without oxygen"
+  },
+  "date": "2027-01-06",
+  "history": {
+    "check": [
+      "Cuban postal worker",
+      "hitchhiked",
+      "took a nap",
+      "fourth place"
+    ],
+    "fact": "A Cuban postman took a nap during the 1904 Olympic marathon and still came 4th.",
+    "more": "Felix Carvajal hitchhiked to St. Louis for the race and arrived starving, in street clothes, with no time to change. He picked fruit off trees as he ran, got stomach cramps, took a nap in the middle of the event, and still finished in fourth place.",
+    "photo": {
+      "file": "File:Carvajal1904.jpg",
+      "alt": "Felix Carvajal running in the 1904 Olympic marathon in St. Louis",
+      "saved": "2027-01-06-history.jpg",
+      "w": 960,
+      "h": 841,
+      "by": "Unknown",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Carvajal1904.jpg"
+    },
+    "source": {
+      "name": "Washington University Libraries",
+      "url": "https://library.washu.edu/news/bizarre-but-true-happenings-at-the-1904-olympics-in-st-louis/"
+    },
+    "topic": "Carvajal's 1904 marathon nap"
+  },
+  "inventions": {
+    "check": [
+      "1943",
+      "400 Slinkys",
+      "90 minutes",
+      "80 feet"
+    ],
+    "fact": "The Slinky began when a spring for ships fell off a shelf and walked.",
+    "more": "In 1943, engineer Richard James was making springs to steady sensitive instruments on ships in rough seas. One spring stepped in arcs to books, a tabletop and the floor, then stood upright. His wife Betty named it, and in 1945 they sold 400 Slinkys in 90 minutes.",
+    "photo": {
+      "file": "File:2006-02-04 Metal spiral.jpg",
+      "alt": "A metal Slinky spring stretched in an arch on a white surface",
+      "saved": "2027-01-06-inventions.jpg",
+      "w": 960,
+      "h": 757,
+      "by": "Roger McLassus",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:2006-02-04_Metal_spiral.jpg"
+    },
+    "source": {
+      "name": "Lemelson Center, MIT",
+      "url": "https://lemelson.mit.edu/resources/richard-james"
+    },
+    "topic": "The Slinky"
+  },
+  "society": {
+    "check": [
+      "No permits are issued for taking cats",
+      "one year at a time",
+      "rabies on Svalbard"
+    ],
+    "fact": "No permit will ever let you take a pet cat to Svalbard, in the Arctic.",
+    "more": "Svalbard has strict rules for animals, and there is rabies there while mainland Norway is free of it. A dog can go only with a permit from the Norwegian Food Safety Authority, granted 1 year at a time. Rabbits, hamsters and caged birds need no permit at all.",
+    "photo": {
+      "file": "File:Longyearbyen view from the mountains.jpg",
+      "alt": "The town of Longyearbyen in a snowy valley in Svalbard, seen from the mountains above",
+      "saved": "2027-01-06-society.jpg",
+      "w": 960,
+      "h": 640,
+      "by": "Andre Shutterbird",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Longyearbyen_view_from_the_mountains.jpg"
+    },
+    "source": {
+      "name": "Nordic cooperation",
+      "url": "https://www.norden.org/en/info-norden/travelling-dogs-or-cats-norway"
+    },
+    "topic": "Svalbard bans pet cats"
+  }
+}
