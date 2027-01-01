@@ -1,0 +1,103 @@
+{
+  "animals": {
+    "check": [
+      "first animals to survive",
+      "3000 water bears",
+      "space vacuum"
+    ],
+    "fact": "Water bears were the first animals to survive exposure to space.",
+    "more": "In September 2007, some 3000 of these tiny tardigrades rode into space on ESA's Foton-M3 mission for 12 days. The space vacuum and cosmic radiation were not a problem for them, and scientists still study how their cells stay safe when they dry out.",
+    "photo": {
+      "file": "File:USNM 1616673 - Florarctus white background.jpg",
+      "alt": "A tardigrade, also called a water bear, seen close up under a microscope",
+      "saved": "2027-01-07-animals.jpg",
+      "w": 960,
+      "h": 780,
+      "by": "Chiswick Chap",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:USNM_1616673_-_Florarctus_white_background.jpg"
+    },
+    "source": {
+      "name": "European Space Agency",
+      "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/tiny-animals-survive-exposure-to-space"
+    },
+    "topic": "Tardigrades in space"
+  },
+  "date": "2027-01-07",
+  "history": {
+    "check": [
+      "mob of rabbits",
+      "tamed rabbits",
+      "Treaty of Tilsit"
+    ],
+    "fact": "In July 1807, a mob of tame rabbits chased Napoleon into his carriage.",
+    "more": "According to the memoirs of General Paul Thiebault, published in the 1890s, a rabbit hunt was held to celebrate the Treaty of Tilsit. Napoleon's chief of staff bought tamed rabbits instead of wild ones, and the rabbits, used to people, converged on Napoleon.",
+    "photo": {
+      "file": "File:Rabbits at Polyface Farm.jpg",
+      "alt": "A group of tame rabbits together in a pen on a farm",
+      "saved": "2027-01-07-history.jpg",
+      "w": 960,
+      "h": 720,
+      "by": "Jessica Reeder",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Rabbits_at_Polyface_Farm.jpg"
+    },
+    "source": {
+      "name": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/timeline/Napoleon/"
+    },
+    "topic": "Napoleon and the rabbits"
+  },
+  "inventions": {
+    "check": [
+      "rolled a piece of paper",
+      "around 1816",
+      "wooden tube"
+    ],
+    "fact": "The first stethoscope was a tube of rolled paper used in 1816.",
+    "more": "French doctor Rene Laennec was consulted by a young woman with heart problems and thought it improper to put his head on her chest. He rolled paper into a tube, heard her heart clearly, then made a wooden tube and called it the stethoscope.",
+    "photo": {
+      "file": "File:Laennecs stethoscope, c 1820. (9660576833).jpg",
+      "alt": "One of Laennec's first wooden stethoscopes, made around 1820",
+      "saved": "2027-01-07-inventions.jpg",
+      "w": 960,
+      "h": 773,
+      "by": "Science Museum London / Science and Society Picture Library",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Laennecs_stethoscope,_c_1820._(9660576833).jpg"
+    },
+    "source": {
+      "name": "Science Museum Group",
+      "url": "https://collection.sciencemuseumgroup.org.uk/people/cp37490/rene-theophile-hyacinthe-laennec"
+    },
+    "topic": "The first stethoscope"
+  },
+  "society": {
+    "check": [
+      "cleaning instils",
+      "treat public spaces with respect",
+      "students themselves take care"
+    ],
+    "fact": "In Japan, schoolchildren clean their own school as part of learning.",
+    "more": "At a Tokyo elementary school visited in 2026, pupils served lunch and cleared up, then took part in cleaning activities. Teachers explained that cleaning instils cooperation and an awareness of the need to treat public spaces with respect.",
+    "photo": {
+      "file": "File:Science class in Japanese elementary school.jpg",
+      "alt": "An empty science classroom inside an elementary school in Japan",
+      "saved": "2027-01-07-society.jpg",
+      "w": 960,
+      "h": 631,
+      "by": "NJo",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Science_class_in_Japanese_elementary_school.jpg"
+    },
+    "source": {
+      "name": "EDU-Port Japan, MEXT",
+      "url": "https://www.eduport.mext.go.jp/en/journal/other-en/oecd_2026-2/"
+    },
+    "topic": "Japan school cleaning"
+  }
+}
